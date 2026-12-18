@@ -1,6 +1,6 @@
 cask "carrel" do
-  version "1.151.0+0.1.0"
-  sha256 "09738f5467fc18bf19f6fa4a137e09c96279dc0cd45bfb3d7d455a6c70f6dc70"
+  version "1.151.0+0.2.0"
+  sha256 "6849380073b0f19db12d34a1cee961c7bfc19d9e8326d9c727a500ff554e20c6"
 
   url "https://github.com/minhuw/carrel/releases/download/v#{version}/Carrel-darwin-arm64-#{version}.zip"
   name "Carrel"
